@@ -1,0 +1,112 @@
+{
+  "full_name": {
+    "value": "Vikram Joshi",
+    "status": "found",
+    "source_quote": "Vikram Joshi",
+    "note": null
+  },
+  "email": {
+    "value": "vikram.joshi@example.com",
+    "status": "ambiguous",
+    "source_quote": "Primary Email: vikram.joshi@example.com",
+    "note": "Also found: vjoshi.work@example.org"
+  },
+  "phone": {
+    "value": "+91-9700011223",
+    "status": "ambiguous",
+    "source_quote": "Mobile: +91-9700011223",
+    "note": "Also found: +91-4023456789"
+  },
+  "location": {
+    "value": "Hyderabad, India",
+    "status": "found",
+    "source_quote": "Hyderabad, India",
+    "note": null
+  },
+  "linkedin_url": {
+    "value": "https://linkedin.com/in/vikramjoshi",
+    "status": "found",
+    "source_quote": "LinkedIn: https://linkedin.com/in/vikramjoshi",
+    "note": null
+  },
+  "github_url": {
+    "value": "https://github.com/vjoshi",
+    "status": "found",
+    "source_quote": "GitHub: https://github.com/vjoshi",
+    "note": null
+  },
+  "skills": {
+    "value": ["Go", "Python", "Kafka", "Kubernetes", "PostgreSQL"],
+    "status": "found",
+    "source_quote": "Go, Python, Kafka, Kubernetes, PostgreSQL",
+    "note": null
+  },
+  "education": [
+    {
+      "institution": {
+        "value": "Osmania University",
+        "status": "found",
+        "source_quote": "Osmania University",
+        "note": null
+      },
+      "degree": {
+        "value": "B.E. Computer Science",
+        "status": "found",
+        "source_quote": "B.E. Computer Science",
+        "note": null
+      },
+      "start_year": {
+        "value": 2018,
+        "status": "found",
+        "source_quote": "(2018 - 2022)",
+        "note": null
+      },
+      "end_year": {
+        "value": 2022,
+        "status": "found",
+        "source_quote": "(2018 - 2022)",
+        "note": null
+      },
+      "grade": {
+        "value": "8.2 CGPA",
+        "status": "found",
+        "source_quote": "8.2 CGPA",
+        "note": null
+      }
+    }
+  ],
+  "experience": [
+    {
+      "organization": {
+        "value": "Orbit Payments",
+        "status": "found",
+        "source_quote": "Backend Developer at Orbit Payments (Jun 2022 - Present)",
+        "note": null
+      },
+      "role": {
+        "value": "Backend Developer",
+        "status": "found",
+        "source_quote": "Backend Developer at Orbit Payments (Jun 2022 - Present)",
+        "note": null
+      },
+      "start": {
+        "value": "Jun 2022",
+        "status": "found",
+        "source_quote": "(Jun 2022 - Present)",
+        "note": null
+      },
+      "end": {
+        "value": "Present",
+        "status": "found",
+        "source_quote": "(Jun 2022 - Present)",
+        "note": null
+      }
+    }
+  ],
+  "projects": {
+    "value": ["Distributed Rate Limiter"],
+    "status": "found",
+    "source_quote": "Distributed Rate Limiter",
+    "note": null
+  }
+}

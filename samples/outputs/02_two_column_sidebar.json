@@ -1,0 +1,142 @@
+{
+  "request_id": "94873280-fe34-4d62-92c2-16cf303367cc",
+  "filename": "02_two_column_sidebar.pdf",
+  "pages": 1,
+  "text_source": "text_layer",
+  "data": {
+    "full_name": {
+      "value": "Priya Nair",
+      "status": "found",
+      "source_quote": "Priya Nair",
+      "note": null
+    },
+    "email": {
+      "value": "priya.nair@example.com",
+      "status": "found",
+      "source_quote": "priya.nair@example.com",
+      "note": null
+    },
+    "phone": {
+      "value": "+91-9820054321",
+      "status": "found",
+      "source_quote": "+91-9820054321",
+      "note": null
+    },
+    "location": {
+      "value": "Kochi, India",
+      "status": "found",
+      "source_quote": "Kochi, India",
+      "note": null
+    },
+    "linkedin_url": {
+      "value": "https://linkedin.com/in/priya-nair",
+      "status": "found",
+      "source_quote": "https://linkedin.com/in/priya-nair",
+      "note": null
+    },
+    "github_url": {
+      "value": "https://github.com/priyanair-dev",
+      "status": "found",
+      "source_quote": "https://github.com/priyanair-dev",
+      "note": null
+    },
+    "skills": {
+      "value": [
+        "TypeScript",
+        "React",
+        "Node.js",
+        "PostgreSQL",
+        "Redis",
+        "AWS"
+      ],
+      "status": "found",
+      "source_quote": "TypeScript, React, Node.js,\nPostgreSQL, Redis, AWS",
+      "note": null
+    },
+    "education": [
+      {
+        "institution": {
+          "value": "Cochin University of Science and Technology",
+          "status": "found",
+          "source_quote": "Cochin University of Science and Technology",
+          "note": null
+        },
+        "degree": {
+          "value": "B.Tech Information Technology",
+          "status": "found",
+          "source_quote": "B.Tech Information\nTechnology",
+          "note": null
+        },
+        "start_year": {
+          "value": 2018,
+          "status": "found",
+          "source_quote": "2018",
+          "note": null
+        },
+        "end_year": {
+          "value": 2022,
+          "status": "found",
+          "source_quote": "2022",
+          "note": null
+        },
+        "grade": {
+          "value": "84%",
+          "status": "found",
+          "source_quote": "84%",
+          "note": null
+        }
+      }
+    ],
+    "experience": [
+      {
+        "organization": {
+          "value": "FinWave Systems",
+          "status": "found",
+          "source_quote": "FinWave Systems",
+          "note": null
+        },
+        "role": {
+          "value": "Frontend Engineer",
+          "status": "found",
+          "source_quote": "Frontend Engineer",
+          "note": null
+        },
+        "start": {
+          "value": "Mar 2022",
+          "status": "found",
+          "source_quote": "Mar 2022",
+          "note": null
+        },
+        "end": {
+          "value": "Present",
+          "status": "found",
+          "source_quote": "Present",
+          "note": null
+        }
+      }
+    ],
+    "projects": {
+      "value": [
+        "Realtime Expense Tracker",
+        "OpenAPI Mock Server"
+      ],
+      "status": "found",
+      "source_quote": "Realtime Expense Tracker\nOpenAPI Mock Server",
+      "note": null
+    }
+  },
+  "summary": {
+    "found": 17,
+    "not_found": 0,
+    "ambiguous": 0,
+    "invalid": 0
+  },
+  "warnings": [],
+  "processing_ms": {
+    "ingest": 0.59,
+    "extract": 2.39,
+    "llm": 3168.58,
+    "validate": 3.77,
+    "total": 3175.35
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "full_name": {
+    "value": "Priya Nair",
+    "status": "found",
+    "source_quote": "Priya Nair",
+    "note": null
+  },
+  "email": {
+    "value": "priya.nair@example.com",
+    "status": "found",
+    "source_quote": "priya.nair@example.com",
+    "note": null
+  },
+  "phone": {
+    "value": "+91-9820054321",
+    "status": "found",
+    "source_quote": "+91-9820054321",
+    "note": null
+  },
+  "location": {
+    "value": "Kochi, India",
+    "status": "found",
+    "source_quote": "Kochi, India",
+    "note": null
+  },
+  "linkedin_url": {
+    "value": "https://linkedin.com/in/priya-nair",
+    "status": "found",
+    "source_quote": "https://linkedin.com/in/priya-nair",
+    "note": null
+  },
+  "github_url": {
+    "value": "https://github.com/priyanair-dev",
+    "status": "found",
+    "source_quote": "https://github.com/priyanair-dev",
+    "note": null
+  },
+  "skills": {
+    "value": ["TypeScript", "React", "Node.js", "PostgreSQL", "Redis", "AWS"],
+    "status": "found",
+    "source_quote": "TypeScript, React, Node.js, PostgreSQL, Redis, AWS",
+    "note": null
+  },
+  "education": [
+    {
+      "institution": {
+        "value": "Cochin University of Science and Technology",
+        "status": "found",
+        "source_quote": "Cochin University of Science and Technology",
+        "note": null
+      },
+      "degree": {
+        "value": "B.Tech Information Technology",
+        "status": "found",
+        "source_quote": "B.Tech Information Technology",
+        "note": null
+      },
+      "start_year": {
+        "value": 2018,
+        "status": "found",
+        "source_quote": "(2018 - 2022)",
+        "note": null
+      },
+      "end_year": {
+        "value": 2022,
+        "status": "found",
+        "source_quote": "(2018 - 2022)",
+        "note": null
+      },
+      "grade": {
+        "value": "84%",
+        "status": "found",
+        "source_quote": "84%",
+        "note": null
+      }
+    }
+  ],
+  "experience": [
+    {
+      "organization": {
+        "value": "FinWave Systems",
+        "status": "found",
+        "source_quote": "Frontend Engineer — FinWave Systems (Mar 2022 - Present)",
+        "note": null
+      },
+      "role": {
+        "value": "Frontend Engineer",
+        "status": "found",
+        "source_quote": "Frontend Engineer — FinWave Systems (Mar 2022 - Present)",
+        "note": null
+      },
+      "start": {
+        "value": "Mar 2022",
+        "status": "found",
+        "source_quote": "(Mar 2022 - Present)",
+        "note": null
+      },
+      "end": {
+        "value": "Present",
+        "status": "found",
+        "source_quote": "(Mar 2022 - Present)",
+        "note": null
+      }
+    }
+  ],
+  "projects": {
+    "value": ["Realtime Expense Tracker", "OpenAPI Mock Server"],
+    "status": "found",
+    "source_quote": "Realtime Expense Tracker\nOpenAPI Mock Server",
+    "note": null
+  }
+}

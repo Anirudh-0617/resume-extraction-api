@@ -1,0 +1,138 @@
+{
+  "full_name": {
+    "value": "Ananya Verma",
+    "status": "found",
+    "source_quote": "Ananya Verma",
+    "note": null
+  },
+  "email": {
+    "value": "ananya.verma@example.com",
+    "status": "found",
+    "source_quote": "Email: ananya.verma@example.com",
+    "note": null
+  },
+  "phone": {
+    "value": "+91-9818022334",
+    "status": "found",
+    "source_quote": "Phone: +91-9818022334",
+    "note": null
+  },
+  "location": {
+    "value": "New Delhi, India",
+    "status": "found",
+    "source_quote": "New Delhi, India",
+    "note": null
+  },
+  "linkedin_url": {
+    "value": "https://linkedin.com/in/ananya-verma",
+    "status": "found",
+    "source_quote": "LinkedIn: https://linkedin.com/in/ananya-verma",
+    "note": null
+  },
+  "github_url": {
+    "value": "https://github.com/ananyaverma",
+    "status": "found",
+    "source_quote": "GitHub: https://github.com/ananyaverma",
+    "note": null
+  },
+  "skills": {
+    "value": ["Python", "HuggingFace", "PyTorch", "FastAPI", "Docker"],
+    "status": "found",
+    "source_quote": "Python, HuggingFace, PyTorch, FastAPI, Docker",
+    "note": null
+  },
+  "education": [
+    {
+      "institution": {
+        "value": "Delhi Technological University",
+        "status": "found",
+        "source_quote": "Delhi Technological University",
+        "note": null
+      },
+      "degree": {
+        "value": "B.Tech Software Engineering",
+        "status": "found",
+        "source_quote": "B.Tech Software Engineering",
+        "note": null
+      },
+      "start_year": {
+        "value": 2019,
+        "status": "found",
+        "source_quote": "(2019 - 2023)",
+        "note": null
+      },
+      "end_year": {
+        "value": 2023,
+        "status": "found",
+        "source_quote": "(2019 - 2023)",
+        "note": null
+      },
+      "grade": {
+        "value": "9.1 CGPA",
+        "status": "found",
+        "source_quote": "9.1 CGPA",
+        "note": null
+      }
+    }
+  ],
+  "experience": [
+    {
+      "organization": {
+        "value": "VectorScale AI",
+        "status": "found",
+        "source_quote": "ML Engineer, VectorScale AI | 01/2024 - Present",
+        "note": null
+      },
+      "role": {
+        "value": "ML Engineer",
+        "status": "found",
+        "source_quote": "ML Engineer, VectorScale AI | 01/2024 - Present",
+        "note": null
+      },
+      "start": {
+        "value": "01/2024",
+        "status": "found",
+        "source_quote": "01/2024 - Present",
+        "note": null
+      },
+      "end": {
+        "value": "Present",
+        "status": "found",
+        "source_quote": "01/2024 - Present",
+        "note": null
+      }
+    },
+    {
+      "organization": {
+        "value": "Indraprastha Labs",
+        "status": "found",
+        "source_quote": "Research Intern, Indraprastha Labs | Jan 2023 - 08/2023",
+        "note": null
+      },
+      "role": {
+        "value": "Research Intern",
+        "status": "found",
+        "source_quote": "Research Intern, Indraprastha Labs | Jan 2023 - 08/2023",
+        "note": null
+      },
+      "start": {
+        "value": "Jan 2023",
+        "status": "found",
+        "source_quote": "Jan 2023 - 08/2023",
+        "note": null
+      },
+      "end": {
+        "value": "08/2023",
+        "status": "found",
+        "source_quote": "Jan 2023 - 08/2023",
+        "note": null
+      }
+    }
+  ],
+  "projects": {
+    "value": ["Legal Clause Classifier", "RAG Evaluation Harness"],
+    "status": "found",
+    "source_quote": "Legal Clause Classifier; RAG Evaluation Harness",
+    "note": null
+  }
+}

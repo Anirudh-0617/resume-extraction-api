@@ -1,0 +1,109 @@
+{
+  "request_id": "73414c15-dea1-420b-96ad-96101fbf0a2f",
+  "filename": "08_sparse_short.pdf",
+  "pages": 1,
+  "text_source": "text_layer",
+  "data": {
+    "full_name": {
+      "value": "Neha Kapoor",
+      "status": "found",
+      "source_quote": "Neha Kapoor",
+      "note": null
+    },
+    "email": {
+      "value": "neha.kapoor@example.com",
+      "status": "found",
+      "source_quote": "neha.kapoor@example.com",
+      "note": null
+    },
+    "phone": {
+      "value": null,
+      "status": "not_found",
+      "source_quote": null,
+      "note": "Phone number is not present in the document."
+    },
+    "location": {
+      "value": null,
+      "status": "not_found",
+      "source_quote": null,
+      "note": "Location is not present in the document."
+    },
+    "linkedin_url": {
+      "value": null,
+      "status": "not_found",
+      "source_quote": null,
+      "note": "LinkedIn URL is not present in the document."
+    },
+    "github_url": {
+      "value": null,
+      "status": "not_found",
+      "source_quote": null,
+      "note": "GitHub URL is not present in the document."
+    },
+    "skills": {
+      "value": [
+        "Excel",
+        "SQL",
+        "Python"
+      ],
+      "status": "found",
+      "source_quote": "Excel, SQL, Python",
+      "note": null
+    },
+    "education": [
+      {
+        "institution": {
+          "value": "Delhi University",
+          "status": "found",
+          "source_quote": "Delhi University",
+          "note": null
+        },
+        "degree": {
+          "value": "B.Sc Statistics",
+          "status": "found",
+          "source_quote": "B.Sc Statistics",
+          "note": null
+        },
+        "start_year": {
+          "value": 2021,
+          "status": "found",
+          "source_quote": "2021",
+          "note": null
+        },
+        "end_year": {
+          "value": 2024,
+          "status": "found",
+          "source_quote": "2024",
+          "note": null
+        },
+        "grade": {
+          "value": null,
+          "status": "not_found",
+          "source_quote": null,
+          "note": "Grade is not present in the document."
+        }
+      }
+    ],
+    "experience": [],
+    "projects": {
+      "value": null,
+      "status": "not_found",
+      "source_quote": null,
+      "note": "Projects are not present in the document."
+    }
+  },
+  "summary": {
+    "found": 7,
+    "not_found": 6,
+    "ambiguous": 0,
+    "invalid": 0
+  },
+  "warnings": [],
+  "processing_ms": {
+    "ingest": 0.79,
+    "extract": 7.33,
+    "llm": 2553.75,
+    "validate": 0.91,
+    "total": 2562.83
+  }
+}

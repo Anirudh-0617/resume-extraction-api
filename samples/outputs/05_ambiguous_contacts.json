@@ -1,0 +1,143 @@
+{
+  "request_id": "c6323bb7-71d8-4f20-aaef-0fa26a7f9e93",
+  "filename": "05_ambiguous_contacts.pdf",
+  "pages": 1,
+  "text_source": "text_layer",
+  "data": {
+    "full_name": {
+      "value": "Vikram Joshi",
+      "status": "found",
+      "source_quote": "Vikram Joshi",
+      "note": null
+    },
+    "email": {
+      "value": "vikram.joshi@example.com",
+      "status": "ambiguous",
+      "source_quote": "vikram.joshi@example.com",
+      "note": "Multiple emails found: vikram.joshi@example.com, vjoshi.work@example.org"
+    },
+    "phone": {
+      "value": "+91-9700011223",
+      "status": "ambiguous",
+      "source_quote": "+91-9700011223",
+      "note": "Multiple phone numbers found: +91-9700011223, +91-4023456789"
+    },
+    "location": {
+      "value": "Hyderabad, India",
+      "status": "found",
+      "source_quote": "Hyderabad, India",
+      "note": null
+    },
+    "linkedin_url": {
+      "value": "https://linkedin.com/in/vikramjoshi",
+      "status": "found",
+      "source_quote": "https://linkedin.com/in/vikramjoshi",
+      "note": null
+    },
+    "github_url": {
+      "value": "https://github.com/vjoshi",
+      "status": "found",
+      "source_quote": "https://github.com/vjoshi",
+      "note": null
+    },
+    "skills": {
+      "value": [
+        "Go",
+        "Python",
+        "Kafka",
+        "Kubernetes",
+        "PostgreSQL"
+      ],
+      "status": "found",
+      "source_quote": "Go, Python, Kafka, Kubernetes, PostgreSQL",
+      "note": null
+    },
+    "education": [
+      {
+        "institution": {
+          "value": "Osmania University",
+          "status": "found",
+          "source_quote": "Osmania University",
+          "note": null
+        },
+        "degree": {
+          "value": "B.E. Computer Science",
+          "status": "found",
+          "source_quote": "B.E. Computer Science",
+          "note": null
+        },
+        "start_year": {
+          "value": 2018,
+          "status": "found",
+          "source_quote": "2018",
+          "note": null
+        },
+        "end_year": {
+          "value": 2022,
+          "status": "found",
+          "source_quote": "2022",
+          "note": null
+        },
+        "grade": {
+          "value": "8.2 CGPA",
+          "status": "found",
+          "source_quote": "8.2 CGPA",
+          "note": null
+        }
+      }
+    ],
+    "experience": [
+      {
+        "organization": {
+          "value": "Orbit Payments",
+          "status": "found",
+          "source_quote": "Orbit Payments",
+          "note": null
+        },
+        "role": {
+          "value": "Backend Developer",
+          "status": "found",
+          "source_quote": "Backend Developer",
+          "note": null
+        },
+        "start": {
+          "value": "Jun 2022",
+          "status": "found",
+          "source_quote": "Jun 2022",
+          "note": null
+        },
+        "end": {
+          "value": "Present",
+          "status": "found",
+          "source_quote": "Present",
+          "note": null
+        }
+      }
+    ],
+    "projects": {
+      "value": [
+        "Distributed Rate Limiter"
+      ],
+      "status": "found",
+      "source_quote": "Distributed Rate Limiter",
+      "note": null
+    }
+  },
+  "summary": {
+    "found": 15,
+    "not_found": 0,
+    "ambiguous": 2,
+    "invalid": 0
+  },
+  "warnings": [
+    "email: ambiguous (Multiple emails found: vikram.joshi@example.com, vjoshi.work@example.org)",
+    "phone: ambiguous (Multiple phone numbers found: +91-9700011223, +91-4023456789)"
+  ],
+  "processing_ms": {
+    "ingest": 0.74,
+    "extract": 3.01,
+    "llm": 3063.1,
+    "validate": 1.53,
+    "total": 3068.42
+  }
+}

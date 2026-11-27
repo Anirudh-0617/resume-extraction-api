@@ -1,0 +1,85 @@
+{
+  "full_name": {
+    "value": "Neha Kapoor",
+    "status": "found",
+    "source_quote": "Neha Kapoor",
+    "note": null
+  },
+  "email": {
+    "value": "neha.kapoor@example.com",
+    "status": "found",
+    "source_quote": "Email: neha.kapoor@example.com",
+    "note": null
+  },
+  "phone": {
+    "value": null,
+    "status": "not_found",
+    "source_quote": null,
+    "note": "Not present in document"
+  },
+  "location": {
+    "value": null,
+    "status": "not_found",
+    "source_quote": null,
+    "note": "Not present in document"
+  },
+  "linkedin_url": {
+    "value": null,
+    "status": "not_found",
+    "source_quote": null,
+    "note": "Not present in document"
+  },
+  "github_url": {
+    "value": null,
+    "status": "not_found",
+    "source_quote": null,
+    "note": "Not present in document"
+  },
+  "skills": {
+    "value": ["Excel", "SQL", "Python"],
+    "status": "found",
+    "source_quote": "Skills: Excel, SQL, Python",
+    "note": null
+  },
+  "education": [
+    {
+      "institution": {
+        "value": "Delhi University",
+        "status": "found",
+        "source_quote": "Education: Delhi University, B.Sc Statistics, 2021 - 2024",
+        "note": null
+      },
+      "degree": {
+        "value": "B.Sc Statistics",
+        "status": "found",
+        "source_quote": "Education: Delhi University, B.Sc Statistics, 2021 - 2024",
+        "note": null
+      },
+      "start_year": {
+        "value": 2021,
+        "status": "found",
+        "source_quote": "2021 - 2024",
+        "note": null
+      },
+      "end_year": {
+        "value": 2024,
+        "status": "found",
+        "source_quote": "2021 - 2024",
+        "note": null
+      },
+      "grade": {
+        "value": null,
+        "status": "not_found",
+        "source_quote": null,
+        "note": "Not present in document"
+      }
+    }
+  ],
+  "experience": [],
+  "projects": {
+    "value": null,
+    "status": "not_found",
+    "source_quote": null,
+    "note": "Not present in document"
+  }
+}

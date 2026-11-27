@@ -1,0 +1,112 @@
+{
+  "full_name": {
+    "value": "Rohan Kulkarni",
+    "status": "found",
+    "source_quote": "Rohan Kulkarni",
+    "note": null
+  },
+  "email": {
+    "value": "rohan.kulkarni@example.com",
+    "status": "found",
+    "source_quote": "Email: rohan.kulkarni@example.com",
+    "note": null
+  },
+  "phone": {
+    "value": "+91-9765044556",
+    "status": "found",
+    "source_quote": "Phone: +91-9765044556",
+    "note": null
+  },
+  "location": {
+    "value": "Pune, India",
+    "status": "found",
+    "source_quote": "Pune, India",
+    "note": null
+  },
+  "linkedin_url": {
+    "value": "https://linkedin.com/in/rohankulkarni",
+    "status": "found",
+    "source_quote": "LinkedIn: https://linkedin.com/in/rohankulkarni",
+    "note": null
+  },
+  "github_url": {
+    "value": "https://github.com/rohankulkarni",
+    "status": "found",
+    "source_quote": "GitHub: https://github.com/rohankulkarni",
+    "note": null
+  },
+  "skills": {
+    "value": ["Python", "FastAPI", "MongoDB", "Redis", "Kubernetes"],
+    "status": "found",
+    "source_quote": "Python, FastAPI, MongoDB, Redis, Kubernetes",
+    "note": null
+  },
+  "education": [
+    {
+      "institution": {
+        "value": "Pune Institute of Computer Technology",
+        "status": "found",
+        "source_quote": "Pune Institute of Computer Technology",
+        "note": null
+      },
+      "degree": {
+        "value": "B.E. IT",
+        "status": "found",
+        "source_quote": "B.E. IT",
+        "note": null
+      },
+      "start_year": {
+        "value": 2018,
+        "status": "found",
+        "source_quote": "(2018 - 2022)",
+        "note": null
+      },
+      "end_year": {
+        "value": 2022,
+        "status": "found",
+        "source_quote": "(2018 - 2022)",
+        "note": null
+      },
+      "grade": {
+        "value": "8.9 CGPA",
+        "status": "found",
+        "source_quote": "8.9 CGPA",
+        "note": null
+      }
+    }
+  ],
+  "experience": [
+    {
+      "organization": {
+        "value": "Verve Health Tech",
+        "status": "found",
+        "source_quote": "Software Engineer — Verve Health Tech (Feb 2022 - Present)",
+        "note": null
+      },
+      "role": {
+        "value": "Software Engineer",
+        "status": "found",
+        "source_quote": "Software Engineer — Verve Health Tech (Feb 2022 - Present)",
+        "note": null
+      },
+      "start": {
+        "value": "Feb 2022",
+        "status": "found",
+        "source_quote": "(Feb 2022 - Present)",
+        "note": null
+      },
+      "end": {
+        "value": "Present",
+        "status": "found",
+        "source_quote": "(Feb 2022 - Present)",
+        "note": null
+      }
+    }
+  ],
+  "projects": {
+    "value": ["Patient Triage Queue"],
+    "status": "found",
+    "source_quote": "Patient Triage Queue",
+    "note": null
+  }
+}

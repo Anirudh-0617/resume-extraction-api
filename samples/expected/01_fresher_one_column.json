@@ -1,0 +1,112 @@
+{
+  "full_name": {
+    "value": "Aarav Deshmukh",
+    "status": "found",
+    "source_quote": "Aarav Deshmukh",
+    "note": null
+  },
+  "email": {
+    "value": "aarav.deshmukh@example.com",
+    "status": "found",
+    "source_quote": "Email: aarav.deshmukh@example.com",
+    "note": null
+  },
+  "phone": {
+    "value": "+91-9811012345",
+    "status": "found",
+    "source_quote": "Phone: +91-9811012345",
+    "note": null
+  },
+  "location": {
+    "value": "Pune, India",
+    "status": "found",
+    "source_quote": "Pune, India",
+    "note": null
+  },
+  "linkedin_url": {
+    "value": "https://linkedin.com/in/aarav-deshmukh",
+    "status": "found",
+    "source_quote": "LinkedIn: https://linkedin.com/in/aarav-deshmukh",
+    "note": null
+  },
+  "github_url": {
+    "value": "https://github.com/aaravdeshmukh",
+    "status": "found",
+    "source_quote": "GitHub: https://github.com/aaravdeshmukh",
+    "note": null
+  },
+  "skills": {
+    "value": ["Python", "FastAPI", "SQL", "Docker", "Git", "PyTorch"],
+    "status": "found",
+    "source_quote": "Python, FastAPI, SQL, Docker, Git, PyTorch",
+    "note": null
+  },
+  "education": [
+    {
+      "institution": {
+        "value": "National Institute of Technology Pune",
+        "status": "found",
+        "source_quote": "National Institute of Technology Pune",
+        "note": null
+      },
+      "degree": {
+        "value": "B.Tech in Computer Science",
+        "status": "found",
+        "source_quote": "B.Tech in Computer Science",
+        "note": null
+      },
+      "start_year": {
+        "value": 2021,
+        "status": "found",
+        "source_quote": "(2021 - 2025)",
+        "note": null
+      },
+      "end_year": {
+        "value": 2025,
+        "status": "found",
+        "source_quote": "(2021 - 2025)",
+        "note": null
+      },
+      "grade": {
+        "value": "8.8/10",
+        "status": "found",
+        "source_quote": "CGPA: 8.8/10",
+        "note": null
+      }
+    }
+  ],
+  "experience": [
+    {
+      "organization": {
+        "value": "Acme Cloud Labs",
+        "status": "found",
+        "source_quote": "Software Engineering Intern, Acme Cloud Labs",
+        "note": null
+      },
+      "role": {
+        "value": "Software Engineering Intern",
+        "status": "found",
+        "source_quote": "Software Engineering Intern, Acme Cloud Labs",
+        "note": null
+      },
+      "start": {
+        "value": "May 2024",
+        "status": "found",
+        "source_quote": "May 2024 - Jul 2024",
+        "note": null
+      },
+      "end": {
+        "value": "Jul 2024",
+        "status": "found",
+        "source_quote": "May 2024 - Jul 2024",
+        "note": null
+      }
+    }
+  ],
+  "projects": {
+    "value": ["Smart Traffic Signal Optimizer", "Campus Document Search Engine"],
+    "status": "found",
+    "source_quote": "1. Smart Traffic Signal Optimizer\n2. Campus Document Search Engine",
+    "note": null
+  }
+}

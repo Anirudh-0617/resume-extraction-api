@@ -1,0 +1,168 @@
+{
+  "request_id": "9b5c64e3-648d-467c-a9af-461b0ab1bed4",
+  "filename": "03_table_layout.pdf",
+  "pages": 1,
+  "text_source": "text_layer",
+  "data": {
+    "full_name": {
+      "value": "Kabir Sharma",
+      "status": "found",
+      "source_quote": "Kabir Sharma",
+      "note": null
+    },
+    "email": {
+      "value": "kabir.sharma@example.com",
+      "status": "found",
+      "source_quote": "kabir.sharma@example.com",
+      "note": null
+    },
+    "phone": {
+      "value": "+91-9900112233",
+      "status": "found",
+      "source_quote": "+91-9900112233",
+      "note": null
+    },
+    "location": {
+      "value": "Bengaluru, India",
+      "status": "found",
+      "source_quote": "Bengaluru, India",
+      "note": null
+    },
+    "linkedin_url": {
+      "value": "https://linkedin.com/in/kabirsharma",
+      "status": "found",
+      "source_quote": "https://linkedin.com/in/kabirsharma",
+      "note": null
+    },
+    "github_url": {
+      "value": "https://github.com/kabir-sharma",
+      "status": "found",
+      "source_quote": "https://github.com/kabir-sharma",
+      "note": null
+    },
+    "skills": {
+      "value": [
+        "Python",
+        "Spark",
+        "Airflow",
+        "Snowflake",
+        "dbt",
+        "SQL"
+      ],
+      "status": "found",
+      "source_quote": "Python, Spark, Airflow, Snowflake, dbt, SQL",
+      "note": null
+    },
+    "education": [
+      {
+        "institution": {
+          "value": "IIIT Bangalore",
+          "status": "found",
+          "source_quote": "IIIT Bangalore",
+          "note": null
+        },
+        "degree": {
+          "value": "M.Tech Data Science",
+          "status": "found",
+          "source_quote": "M.Tech Data Science",
+          "note": null
+        },
+        "start_year": {
+          "value": 2019,
+          "status": "found",
+          "source_quote": "2019",
+          "note": null
+        },
+        "end_year": {
+          "value": 2021,
+          "status": "found",
+          "source_quote": "2021",
+          "note": null
+        },
+        "grade": {
+          "value": "3.7/4.0 GPA",
+          "status": "found",
+          "source_quote": "3.7/4.0 GPA",
+          "note": null
+        }
+      }
+    ],
+    "experience": [
+      {
+        "organization": {
+          "value": "DataPulse Analytics",
+          "status": "found",
+          "source_quote": "DataPulse Analytics",
+          "note": null
+        },
+        "role": {
+          "value": "Data Engineer",
+          "status": "found",
+          "source_quote": "Data Engineer",
+          "note": null
+        },
+        "start": {
+          "value": "Jul 2021",
+          "status": "found",
+          "source_quote": "Jul 2021",
+          "note": null
+        },
+        "end": {
+          "value": "Dec 2023",
+          "status": "found",
+          "source_quote": "Dec 2023",
+          "note": null
+        }
+      },
+      {
+        "organization": {
+          "value": "Northstar Retail AI",
+          "status": "found",
+          "source_quote": "Northstar Retail AI",
+          "note": null
+        },
+        "role": {
+          "value": "Senior Data Engineer",
+          "status": "found",
+          "source_quote": "Senior Data Engineer",
+          "note": null
+        },
+        "start": {
+          "value": "Jan 2024",
+          "status": "found",
+          "source_quote": "Jan 2024",
+          "note": null
+        },
+        "end": {
+          "value": "Present",
+          "status": "found",
+          "source_quote": "Present",
+          "note": null
+        }
+      }
+    ],
+    "projects": {
+      "value": [
+        "Warehouse Lineage Visualizer",
+        "Streaming Fraud Alert Pipeline"
+      ],
+      "status": "found",
+      "source_quote": "Warehouse Lineage Visualizer; Streaming Fraud Alert Pipeline",
+      "note": null
+    }
+  },
+  "summary": {
+    "found": 21,
+    "not_found": 0,
+    "ambiguous": 0,
+    "invalid": 0
+  },
+  "warnings": [],
+  "processing_ms": {
+    "ingest": 0.6,
+    "extract": 2.74,
+    "llm": 3263.56,
+    "validate": 2.01,
+    "total": 3268.94
+  }
+}

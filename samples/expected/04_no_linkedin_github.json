@@ -1,0 +1,112 @@
+{
+  "full_name": {
+    "value": "Meera Iyer",
+    "status": "found",
+    "source_quote": "Meera Iyer",
+    "note": null
+  },
+  "email": {
+    "value": "meera.iyer@example.com",
+    "status": "found",
+    "source_quote": "Email: meera.iyer@example.com",
+    "note": null
+  },
+  "phone": {
+    "value": "+91-9840077889",
+    "status": "found",
+    "source_quote": "Phone: +91-9840077889",
+    "note": null
+  },
+  "location": {
+    "value": "Chennai, India",
+    "status": "found",
+    "source_quote": "Chennai, India",
+    "note": null
+  },
+  "linkedin_url": {
+    "value": null,
+    "status": "not_found",
+    "source_quote": null,
+    "note": "Not present in document"
+  },
+  "github_url": {
+    "value": null,
+    "status": "not_found",
+    "source_quote": null,
+    "note": "Not present in document"
+  },
+  "skills": {
+    "value": ["Python", "Selenium", "Pytest", "Jenkins", "Linux"],
+    "status": "found",
+    "source_quote": "Python, Selenium, Pytest, Jenkins, Linux",
+    "note": null
+  },
+  "education": [
+    {
+      "institution": {
+        "value": "Anna University",
+        "status": "found",
+        "source_quote": "Anna University",
+        "note": null
+      },
+      "degree": {
+        "value": "B.E. Electronics and Communication",
+        "status": "found",
+        "source_quote": "B.E. Electronics and Communication",
+        "note": null
+      },
+      "start_year": {
+        "value": 2016,
+        "status": "found",
+        "source_quote": "(2016 - 2020)",
+        "note": null
+      },
+      "end_year": {
+        "value": 2020,
+        "status": "found",
+        "source_quote": "(2016 - 2020)",
+        "note": null
+      },
+      "grade": {
+        "value": "79.5%",
+        "status": "found",
+        "source_quote": "79.5%",
+        "note": null
+      }
+    }
+  ],
+  "experience": [
+    {
+      "organization": {
+        "value": "Meridian Logistics",
+        "status": "found",
+        "source_quote": "QA Automation Engineer at Meridian Logistics (Aug 2020 - Nov 2024)",
+        "note": null
+      },
+      "role": {
+        "value": "QA Automation Engineer",
+        "status": "found",
+        "source_quote": "QA Automation Engineer at Meridian Logistics (Aug 2020 - Nov 2024)",
+        "note": null
+      },
+      "start": {
+        "value": "Aug 2020",
+        "status": "found",
+        "source_quote": "(Aug 2020 - Nov 2024)",
+        "note": null
+      },
+      "end": {
+        "value": "Nov 2024",
+        "status": "found",
+        "source_quote": "(Aug 2020 - Nov 2024)",
+        "note": null
+      }
+    }
+  ],
+  "projects": {
+    "value": ["API Contract Regression Runner"],
+    "status": "found",
+    "source_quote": "API Contract Regression Runner",
+    "note": null
+  }
+}

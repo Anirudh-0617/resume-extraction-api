@@ -1,0 +1,112 @@
+{
+  "full_name": {
+    "value": "Devansh Patel",
+    "status": "found",
+    "source_quote": "Devansh Patel",
+    "note": null
+  },
+  "email": {
+    "value": "devansh.patel@example.com",
+    "status": "found",
+    "source_quote": "Email: devansh.patel@example.com",
+    "note": null
+  },
+  "phone": {
+    "value": "+91-9898011223",
+    "status": "found",
+    "source_quote": "Phone: +91-9898011223",
+    "note": null
+  },
+  "location": {
+    "value": "Ahmedabad, India",
+    "status": "found",
+    "source_quote": "Ahmedabad, India",
+    "note": null
+  },
+  "linkedin_url": {
+    "value": "https://linkedin.com/in/devansh-patel",
+    "status": "found",
+    "source_quote": "LinkedIn: https://linkedin.com/in/devansh-patel",
+    "note": null
+  },
+  "github_url": {
+    "value": "https://github.com/devanshpatel",
+    "status": "found",
+    "source_quote": "GitHub: https://github.com/devanshpatel",
+    "note": null
+  },
+  "skills": {
+    "value": ["Python", "Django", "PostgreSQL", "Celery", "Docker"],
+    "status": "found",
+    "source_quote": "Python, Django, PostgreSQL, Celery, Docker",
+    "note": null
+  },
+  "education": [
+    {
+      "institution": {
+        "value": "Nirma University",
+        "status": "found",
+        "source_quote": "Nirma University",
+        "note": null
+      },
+      "degree": {
+        "value": "B.Tech Computer Engineering",
+        "status": "found",
+        "source_quote": "B.Tech Computer Engineering",
+        "note": null
+      },
+      "start_year": {
+        "value": 2019,
+        "status": "found",
+        "source_quote": "(2019 - 2023)",
+        "note": null
+      },
+      "end_year": {
+        "value": 2023,
+        "status": "found",
+        "source_quote": "(2019 - 2023)",
+        "note": null
+      },
+      "grade": {
+        "value": "8.5 CGPA",
+        "status": "found",
+        "source_quote": "8.5 CGPA",
+        "note": null
+      }
+    }
+  ],
+  "experience": [
+    {
+      "organization": {
+        "value": "SwiftCart Commerce",
+        "status": "found",
+        "source_quote": "Backend Engineer — SwiftCart Commerce (Jul 2023 - Present)",
+        "note": null
+      },
+      "role": {
+        "value": "Backend Engineer",
+        "status": "found",
+        "source_quote": "Backend Engineer — SwiftCart Commerce (Jul 2023 - Present)",
+        "note": null
+      },
+      "start": {
+        "value": "Jul 2023",
+        "status": "found",
+        "source_quote": "(Jul 2023 - Present)",
+        "note": null
+      },
+      "end": {
+        "value": "Present",
+        "status": "found",
+        "source_quote": "(Jul 2023 - Present)",
+        "note": null
+      }
+    }
+  ],
+  "projects": {
+    "value": ["Inventory Sync Microservice"],
+    "status": "found",
+    "source_quote": "Inventory Sync Microservice",
+    "note": null
+  }
+}

@@ -1,0 +1,140 @@
+{
+  "request_id": "c168e826-0298-48cd-9b30-5a408fc83e35",
+  "filename": "04_no_linkedin_github.pdf",
+  "pages": 1,
+  "text_source": "text_layer",
+  "data": {
+    "full_name": {
+      "value": "Meera Iyer",
+      "status": "found",
+      "source_quote": "Meera Iyer",
+      "note": null
+    },
+    "email": {
+      "value": "meera.iyer@example.com",
+      "status": "found",
+      "source_quote": "meera.iyer@example.com",
+      "note": null
+    },
+    "phone": {
+      "value": "+91-9840077889",
+      "status": "found",
+      "source_quote": "+91-9840077889",
+      "note": null
+    },
+    "location": {
+      "value": "Chennai, India",
+      "status": "found",
+      "source_quote": "Chennai, India",
+      "note": null
+    },
+    "linkedin_url": {
+      "value": null,
+      "status": "not_found",
+      "source_quote": null,
+      "note": "LinkedIn URL is not present in the document."
+    },
+    "github_url": {
+      "value": null,
+      "status": "not_found",
+      "source_quote": null,
+      "note": "GitHub URL is not present in the document."
+    },
+    "skills": {
+      "value": [
+        "Python",
+        "Selenium",
+        "Pytest",
+        "Jenkins",
+        "Linux"
+      ],
+      "status": "found",
+      "source_quote": "Python, Selenium, Pytest, Jenkins, Linux",
+      "note": null
+    },
+    "education": [
+      {
+        "institution": {
+          "value": "Anna University",
+          "status": "found",
+          "source_quote": "Anna University",
+          "note": null
+        },
+        "degree": {
+          "value": "B.E. Electronics and Communication",
+          "status": "found",
+          "source_quote": "B.E. Electronics and Communication",
+          "note": null
+        },
+        "start_year": {
+          "value": 2016,
+          "status": "found",
+          "source_quote": "2016",
+          "note": null
+        },
+        "end_year": {
+          "value": 2020,
+          "status": "found",
+          "source_quote": "2020",
+          "note": null
+        },
+        "grade": {
+          "value": "79.5%",
+          "status": "found",
+          "source_quote": "79.5%",
+          "note": null
+        }
+      }
+    ],
+    "experience": [
+      {
+        "organization": {
+          "value": "Meridian Logistics",
+          "status": "found",
+          "source_quote": "Meridian Logistics",
+          "note": null
+        },
+        "role": {
+          "value": "QA Automation Engineer",
+          "status": "found",
+          "source_quote": "QA Automation Engineer",
+          "note": null
+        },
+        "start": {
+          "value": "Aug 2020",
+          "status": "found",
+          "source_quote": "Aug 2020",
+          "note": null
+        },
+        "end": {
+          "value": "Nov 2024",
+          "status": "found",
+          "source_quote": "Nov 2024",
+          "note": null
+        }
+      }
+    ],
+    "projects": {
+      "value": [
+        "API Contract Regression Runner"
+      ],
+      "status": "found",
+      "source_quote": "API Contract Regression Runner",
+      "note": null
+    }
+  },
+  "summary": {
+    "found": 15,
+    "not_found": 2,
+    "ambiguous": 0,
+    "invalid": 0
+  },
+  "warnings": [],
+  "processing_ms": {
+    "ingest": 0.48,
+    "extract": 2.34,
+    "llm": 11564.14,
+    "validate": 1.6,
+    "total": 11568.58
+  }
+}

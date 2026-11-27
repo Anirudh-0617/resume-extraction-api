@@ -1,0 +1,138 @@
+{
+  "full_name": {
+    "value": "Kabir Sharma",
+    "status": "found",
+    "source_quote": "Name Kabir Sharma",
+    "note": null
+  },
+  "email": {
+    "value": "kabir.sharma@example.com",
+    "status": "found",
+    "source_quote": "Email kabir.sharma@example.com",
+    "note": null
+  },
+  "phone": {
+    "value": "+91-9900112233",
+    "status": "found",
+    "source_quote": "Phone +91-9900112233",
+    "note": null
+  },
+  "location": {
+    "value": "Bengaluru, India",
+    "status": "found",
+    "source_quote": "Location Bengaluru, India",
+    "note": null
+  },
+  "linkedin_url": {
+    "value": "https://linkedin.com/in/kabirsharma",
+    "status": "found",
+    "source_quote": "LinkedIn https://linkedin.com/in/kabirsharma",
+    "note": null
+  },
+  "github_url": {
+    "value": "https://github.com/kabir-sharma",
+    "status": "found",
+    "source_quote": "GitHub https://github.com/kabir-sharma",
+    "note": null
+  },
+  "skills": {
+    "value": ["Python", "Spark", "Airflow", "Snowflake", "dbt", "SQL"],
+    "status": "found",
+    "source_quote": "Python, Spark, Airflow, Snowflake, dbt, SQL",
+    "note": null
+  },
+  "education": [
+    {
+      "institution": {
+        "value": "IIIT Bangalore",
+        "status": "found",
+        "source_quote": "IIIT Bangalore",
+        "note": null
+      },
+      "degree": {
+        "value": "M.Tech Data Science",
+        "status": "found",
+        "source_quote": "M.Tech Data Science",
+        "note": null
+      },
+      "start_year": {
+        "value": 2019,
+        "status": "found",
+        "source_quote": "2019 2021",
+        "note": null
+      },
+      "end_year": {
+        "value": 2021,
+        "status": "found",
+        "source_quote": "2019 2021",
+        "note": null
+      },
+      "grade": {
+        "value": "3.7/4.0 GPA",
+        "status": "found",
+        "source_quote": "3.7/4.0 GPA",
+        "note": null
+      }
+    }
+  ],
+  "experience": [
+    {
+      "organization": {
+        "value": "DataPulse Analytics",
+        "status": "found",
+        "source_quote": "DataPulse Analytics Data Engineer Jul 2021 Dec 2023",
+        "note": null
+      },
+      "role": {
+        "value": "Data Engineer",
+        "status": "found",
+        "source_quote": "DataPulse Analytics Data Engineer Jul 2021 Dec 2023",
+        "note": null
+      },
+      "start": {
+        "value": "Jul 2021",
+        "status": "found",
+        "source_quote": "Jul 2021 Dec 2023",
+        "note": null
+      },
+      "end": {
+        "value": "Dec 2023",
+        "status": "found",
+        "source_quote": "Jul 2021 Dec 2023",
+        "note": null
+      }
+    },
+    {
+      "organization": {
+        "value": "Northstar Retail AI",
+        "status": "found",
+        "source_quote": "Northstar Retail AI Senior Data Engineer Jan 2024 Present",
+        "note": null
+      },
+      "role": {
+        "value": "Senior Data Engineer",
+        "status": "found",
+        "source_quote": "Northstar Retail AI Senior Data Engineer Jan 2024 Present",
+        "note": null
+      },
+      "start": {
+        "value": "Jan 2024",
+        "status": "found",
+        "source_quote": "Jan 2024 Present",
+        "note": null
+      },
+      "end": {
+        "value": "Present",
+        "status": "found",
+        "source_quote": "Jan 2024 Present",
+        "note": null
+      }
+    }
+  ],
+  "projects": {
+    "value": ["Warehouse Lineage Visualizer", "Streaming Fraud Alert Pipeline"],
+    "status": "found",
+    "source_quote": "Warehouse Lineage Visualizer; Streaming Fraud Alert Pipeline",
+    "note": null
+  }
+}

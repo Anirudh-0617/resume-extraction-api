@@ -1,0 +1,164 @@
+{
+  "full_name": {
+    "value": "Siddharth Rao",
+    "status": "found",
+    "source_quote": "Siddharth Rao",
+    "note": null
+  },
+  "email": {
+    "value": "siddharth.rao@example.com",
+    "status": "found",
+    "source_quote": "siddharth.rao@example.com",
+    "note": null
+  },
+  "phone": {
+    "value": "+91-9821099887",
+    "status": "found",
+    "source_quote": "+91-9821099887",
+    "note": null
+  },
+  "location": {
+    "value": "Mumbai, India",
+    "status": "found",
+    "source_quote": "Mumbai, India",
+    "note": null
+  },
+  "linkedin_url": {
+    "value": "https://linkedin.com/in/siddharthrao",
+    "status": "found",
+    "source_quote": "LinkedIn: https://linkedin.com/in/siddharthrao",
+    "note": null
+  },
+  "github_url": {
+    "value": "https://github.com/srao-eng",
+    "status": "found",
+    "source_quote": "GitHub: https://github.com/srao-eng",
+    "note": null
+  },
+  "skills": {
+    "value": ["Kubernetes", "Terraform", "Go", "Python", "Prometheus", "AWS", "Linux"],
+    "status": "found",
+    "source_quote": "Kubernetes, Terraform, Go, Python, Prometheus, AWS, Linux",
+    "note": null
+  },
+  "education": [
+    {
+      "institution": {
+        "value": "University of Mumbai",
+        "status": "found",
+        "source_quote": "University of Mumbai",
+        "note": null
+      },
+      "degree": {
+        "value": "B.E. Computer Engineering",
+        "status": "found",
+        "source_quote": "B.E. Computer Engineering",
+        "note": null
+      },
+      "start_year": {
+        "value": 2013,
+        "status": "found",
+        "source_quote": "(2013 - 2017)",
+        "note": null
+      },
+      "end_year": {
+        "value": 2017,
+        "status": "found",
+        "source_quote": "(2013 - 2017)",
+        "note": null
+      },
+      "grade": {
+        "value": "8.4 CGPA",
+        "status": "found",
+        "source_quote": "8.4 CGPA",
+        "note": null
+      }
+    }
+  ],
+  "experience": [
+    {
+      "organization": {
+        "value": "CloudGrid Corp",
+        "status": "found",
+        "source_quote": "Staff Platform Engineer — CloudGrid Corp (Apr 2023 - Present)",
+        "note": null
+      },
+      "role": {
+        "value": "Staff Platform Engineer",
+        "status": "found",
+        "source_quote": "Staff Platform Engineer — CloudGrid Corp (Apr 2023 - Present)",
+        "note": null
+      },
+      "start": {
+        "value": "Apr 2023",
+        "status": "found",
+        "source_quote": "(Apr 2023 - Present)",
+        "note": null
+      },
+      "end": {
+        "value": "Present",
+        "status": "found",
+        "source_quote": "(Apr 2023 - Present)",
+        "note": null
+      }
+    },
+    {
+      "organization": {
+        "value": "FinCore Tech",
+        "status": "found",
+        "source_quote": "Senior Site Reliability Engineer — FinCore Tech (Feb 2020 - Mar 2023)",
+        "note": null
+      },
+      "role": {
+        "value": "Senior Site Reliability Engineer",
+        "status": "found",
+        "source_quote": "Senior Site Reliability Engineer — FinCore Tech (Feb 2020 - Mar 2023)",
+        "note": null
+      },
+      "start": {
+        "value": "Feb 2020",
+        "status": "found",
+        "source_quote": "(Feb 2020 - Mar 2023)",
+        "note": null
+      },
+      "end": {
+        "value": "Mar 2023",
+        "status": "found",
+        "source_quote": "(Feb 2020 - Mar 2023)",
+        "note": null
+      }
+    },
+    {
+      "organization": {
+        "value": "BluePeak Software",
+        "status": "found",
+        "source_quote": "Systems Engineer — BluePeak Software (Jul 2017 - Jan 2020)",
+        "note": null
+      },
+      "role": {
+        "value": "Systems Engineer",
+        "status": "found",
+        "source_quote": "Systems Engineer — BluePeak Software (Jul 2017 - Jan 2020)",
+        "note": null
+      },
+      "start": {
+        "value": "Jul 2017",
+        "status": "found",
+        "source_quote": "(Jul 2017 - Jan 2020)",
+        "note": null
+      },
+      "end": {
+        "value": "Jan 2020",
+        "status": "found",
+        "source_quote": "(Jul 2017 - Jan 2020)",
+        "note": null
+      }
+    }
+  ],
+  "projects": {
+    "value": ["Zero-Downtime Cluster Upgrader", "eBPF Latency Profiler"],
+    "status": "found",
+    "source_quote": "Zero-Downtime Cluster Upgrader; eBPF Latency Profiler",
+    "note": null
+  }
+}
