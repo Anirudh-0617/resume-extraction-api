@@ -2,6 +2,10 @@
 
 A FastAPI service that extracts structured JSON from resume PDFs with verbatim source evidence (`source_quote`), explicit field statuses (`found`, `not_found`, `ambiguous`, `invalid`), deterministic anti-hallucination grounding checks, and vision OCR fallback for scanned pages.
 
+## Demo video
+
+[Watch the demo: the API running on localhost](https://drive.google.com/file/d/1MeFWt918NhRpfuLPD6PjxEGg-OWqJVNp/view)
+
 ## Explainer Video
 
 [Watch the 2-minute explainer on Google Drive](https://drive.google.com/file/d/1E-v7g7q0Lt4hofdvaD4s49odMqpRivsT/view) or [download it from this repo](video/explainer.mp4) (voice-over and burned-in subtitles; separate [subtitle file](video/explainer.srt)).
@@ -25,6 +29,11 @@ Pipeline stages:
 2. **Text & Scanned Detection** (`app/extract_text.py`): extracts reading-order text blocks (`get_text("blocks", sort=True)`) with PyMuPDF for pages with `>= 50` characters (preventing multi-column line interleaving); renders pages with `< 50` characters to `200` DPI PNG and transcribes them via Gemini Vision. All PyMuPDF calls are serialized under a shared `RLock` (`app/pdf_lock.py`), and `POST /extract` runs off the asyncio event loop via `run_in_threadpool`.
 3. **Structured Extraction** (`app/llm.py`): calls Gemini (`google-genai`, `temperature=0`, `response_mime_type="application/json"`, `response_schema=LLMResumeData`) with a `30s` timeout, up to `2` exponential-backoff retries (`503` on failure), and one schema-repair pass (`502` on double validation failure).
 4. **Deterministic Validation** (`app/validate.py`): verifies every `source_quote` exists in the normalized document text, verifies every `value` appears on token boundaries inside its quote (supporting `source_quotes` for non-contiguous `skills`/`projects` items), and enforces format/range rules (email regex, `10` to `15` digit phones with allowed characters only, `linkedin.com`/`github.com` hostname checks, years in `1980..current_year+6`, `end_year >= start_year`).
+
+## Architecture and Decisions
+
+- [Architecture](docs/architecture.md) and [diagram](docs/architecture.png)
+- [Decision log](docs/DECISIONS.md)
 
 ## Setup
 
@@ -80,9 +89,11 @@ Requires a valid `GEMINI_API_KEY` in `.env`:
 python -m eval.run_eval
 ```
 
-This runs all PDFs in `samples/pdfs/`, writes raw responses to `samples/outputs/`, compares against `samples/expected/`, and writes the accuracy and latency report to `eval/report.md`.
+This runs all PDFs in `samples/pdfs/`, writes raw responses to `samples/outputs/`, compares against `samples/expected/`, and writes the accuracy and latency report to [eval/report.md](eval/report.md).
 
 > **Evaluation disclosure**: Text extraction was changed from line-level `get_text("text", sort=True)` to block-level `get_text("blocks", sort=True)` after `02_two_column_sidebar` failed on wrapped two-column text during initial evaluation (improving accuracy to `182/182` on the same 10-sample eval set).
+
+> **Note**: The 10 resumes and their expected outputs are synthetic and were written by me, so the 100% figure measures regression on a small controlled set, not real-world accuracy.
 
 ## Sample Output
 

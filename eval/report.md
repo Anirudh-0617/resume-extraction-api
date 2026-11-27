@@ -10,6 +10,8 @@
 - **Skills set recall (macro avg)**: 100.0%
 - **Grounding check rejections**: 0
 
+> **Note**: The 10 resumes and their expected outputs are synthetic and were written by me, so the 100% figure measures regression on a small controlled set, not real-world accuracy.
+
 > **Evaluation Note**: Text extraction was switched from line-level `get_text("text", sort=True)` to block-level `get_text("blocks", sort=True)` after initial evaluation showed `02_two_column_sidebar` failing on wrapped two-column text. Numbers above reflect runs after that change on the same 10-sample set.
 
 ## Per-Field Accuracy

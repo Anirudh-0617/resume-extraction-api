@@ -411,6 +411,15 @@ def build_report_markdown(doc_evals: list[DocumentEval]) -> str:
         f"- **Skills set recall (macro avg)**: {avg_skills_r:.1f}%",
         f"- **Grounding check rejections**: {grounding_rejections}",
         "",
+        *(
+            [
+                "> **Note**: The 10 resumes and their expected outputs are synthetic and were written by me, so the "
+                "100% figure measures regression on a small controlled set, not real-world accuracy.",
+                "",
+            ]
+            if total_correct == total_fields
+            else []
+        ),
         "> **Evaluation Note**: Text extraction was switched from line-level `get_text(\"text\", sort=True)` "
         "to block-level `get_text(\"blocks\", sort=True)` after initial evaluation showed `02_two_column_sidebar` "
         "failing on wrapped two-column text. Numbers above reflect runs after that change on the same 10-sample set.",
