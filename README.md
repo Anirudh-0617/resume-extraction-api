@@ -4,7 +4,7 @@ A FastAPI service that extracts structured JSON from resume PDFs with verbatim s
 
 ## Explainer Video
 
-[Watch the 2-minute explainer](video/explainer.mp4) (voice-over and burned-in subtitles; separate [subtitle file](video/explainer.srt)).
+[Watch the 2-minute explainer on Google Drive](https://drive.google.com/file/d/1E-v7g7q0Lt4hofdvaD4s49odMqpRivsT/view) or [download it from this repo](video/explainer.mp4) (voice-over and burned-in subtitles; separate [subtitle file](video/explainer.srt)).
 
 To re-render it (macOS only: needs `say`, `ffmpeg` and `pip install pillow`):
 
