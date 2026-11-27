@@ -2,6 +2,16 @@
 
 A FastAPI service that extracts structured JSON from resume PDFs with verbatim source evidence (`source_quote`), explicit field statuses (`found`, `not_found`, `ambiguous`, `invalid`), deterministic anti-hallucination grounding checks, and vision OCR fallback for scanned pages.
 
+## Explainer Video
+
+[Watch the 2-minute explainer](video/explainer.mp4) (voice-over and burned-in subtitles; separate [subtitle file](video/explainer.srt)).
+
+To re-render it (macOS only: needs `say`, `ffmpeg` and `pip install pillow`):
+
+```bash
+python3 video/make_video.py
+```
+
 ## Overview
 
 Every extracted field is wrapped in an `Extracted[T]` envelope containing:
