@@ -1,9 +1,12 @@
 """Phase 1 API and ingest validation tests."""
 
 import asyncio
+from dataclasses import replace
 import json
 from pathlib import Path
 import time
+from types import SimpleNamespace
+from typing import Any
 
 import httpx
 import pymupdf
@@ -12,6 +15,7 @@ from fastapi.testclient import TestClient
 
 from app.config import settings
 from app.ingest import ingest_pdf, read_upload_bounded
+from app.llm import GeminiClient
 from app.logging_setup import JsonLineFormatter
 from app.main import app
 from app.schemas import FieldStatus, ListField, LLMResumeData, StrField
@@ -308,3 +312,38 @@ def test_unexpected_exception_returns_500_and_logs_error_type(monkeypatch, caplo
     assert "\n" not in formatted
     parsed = json.loads(formatted)
     assert "RuntimeError: unexpected render failure" in parsed["traceback"]
+
+
+def test_extract_double_llm_validation_failure_returns_502(monkeypatch) -> None:
+    class _StubModels:
+        def __init__(self, outcomes: list[str]) -> None:
+            self._outcomes = list(outcomes)
+            self.calls: list[dict[str, Any]] = []
+
+        def generate_content(self, *, model: str, contents: Any, config: Any) -> Any:
+            self.calls.append({"model": model, "contents": contents, "config": config})
+            return SimpleNamespace(text=self._outcomes.pop(0))
+
+    class _StubSDKClient:
+        def __init__(self, outcomes: list[str]) -> None:
+            self.models = _StubModels(outcomes)
+
+    stub_sdk = _StubSDKClient(["not json at all", '{"broken": true}'])
+    monkeypatch.setattr(
+        "app.pipeline.GeminiClient",
+        lambda cfg=None: GeminiClient(
+            cfg=replace(cfg or settings, gemini_api_key="test-key"),
+            sdk_client=stub_sdk,
+            sleep_fn=lambda _: None,
+        ),
+    )
+
+    sample_pdf = Path("samples/pdfs/01_fresher_one_column.pdf").read_bytes()
+    resp = client.post(
+        "/extract",
+        files={"file": ("01_fresher_one_column.pdf", sample_pdf, "application/pdf")},
+    )
+
+    assert resp.status_code == 502
+    assert len(stub_sdk.models.calls) == 2
+    assert "invalid" in resp.json()["detail"].lower()
