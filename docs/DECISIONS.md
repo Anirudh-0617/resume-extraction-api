@@ -49,7 +49,7 @@
 ## Part 2: Reasoning Questions
 
 ### 1. Why choose resumes as the document type?
-Resumes naturally stress-test real document extraction challenges—single-column text, multi-column sidebars, nested tables, mixed date formats, missing optional links, multiple contact details, and scanned image PDFs—while having a standardized schema and allowing 100% synthetic test generation with zero privacy risk.
+Resumes naturally stress-test real document extraction challenges: single-column text, multi-column sidebars, nested tables, mixed date formats, missing optional links, multiple contact details, and scanned image PDFs, while having a standardized schema and allowing 100% synthetic test generation with zero privacy risk.
 
 ### 2. How are missing and ambiguous fields handled?
 - **Missing fields**: The prompt forbids guessing and instructs the model to emit `status="not_found"`, `value=null`, `source_quote=null`. Empty values returned by the model are also normalized to `not_found`.
@@ -83,4 +83,4 @@ OCR is triggered per page only when the stripped extracted text-block characters
 ### 8. How would you extend this service to support more document types (invoices, IDs, receipts)?
 Introduce two clean extension points before extraction:
 1. **Schema Registry**: Map each `DocumentType` (e.g., `resume`, `invoice`, `id_card`) to its `(LLMOutputSchema, APISchema, SystemPrompt, ValidatorFn)` bundle, reusing the shared `Extracted[T]` envelope and `validate_single_field` grounding engine.
-2. **Classifier Step**: After `extract_text.py`, run a lightweight classification step (fast keyword/heuristic pre-check or a short structured Gemini call) to pick the `DocumentType` from the registry—or accept an optional `document_type` hint on `POST /extract`—then route to that type's extraction schema and field-specific rules.
+2. **Classifier Step**: After `extract_text.py`, run a lightweight classification step (fast keyword/heuristic pre-check or a short structured Gemini call) to pick the `DocumentType` from the registry, or accept an optional `document_type` hint on `POST /extract`, then route to that type's extraction schema and field-specific rules.

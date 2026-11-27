@@ -254,4 +254,4 @@ Actual response saved in [01_fresher_one_column.json](samples/outputs/01_fresher
 
 ## AI Tool Disclosure
 
-Built phase by phase with assistance from an AI coding agent (Antigravity / Gemini 4 Hydrogen) following [PS5_SPEC.md](PS5_SPEC.md), with all code, tests, schemas, and synthetic fixtures verified locally via `pytest`.
+Built phase by phase with assistance from an AI coding agent (Antigravity / Gemini 4 Hydrogen) following [PS5_SPEC.md](PS5_SPEC.md), with all code, tests, schemas, and synthetic fixtures verified locally via `pytest`. Claude Code was used for verification, README and evaluation report generator updates, the demo and explainer videos and their scripts, and Git publishing.

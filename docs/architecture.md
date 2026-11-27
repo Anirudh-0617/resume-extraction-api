@@ -1,7 +1,5 @@
 # System Architecture
 
-> Export the diagram below to PNG (e.g., via Mermaid Live Editor or `mmdc -i docs/architecture.md -o docs/architecture.png`) for submission.
-
 ```mermaid
 flowchart TD
     Upload["Client POST /extract (Multipart Upload)"] --> ValidateFile["Ingest & File Validation (app/ingest.py)"]
